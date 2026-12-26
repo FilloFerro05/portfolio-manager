@@ -1,0 +1,16 @@
+# dipendenze: si reinstallano con npm install
+node_modules/
+
+# database locale creato al primo avvio del server
+server/data/
+
+# build del client
+client/dist/
+
+# file di sistema e log
+.DS_Store
+Thumbs.db
+*.log
+
+# configurazioni locali: possono contenere dati riservati
+.env

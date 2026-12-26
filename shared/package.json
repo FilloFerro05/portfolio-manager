@@ -1,0 +1,7 @@
+{
+  "name": "gestore-paper-shared",
+  "version": "1.0.0",
+  "description": "Regole di validazione usate sia dal client sia dal server",
+  "private": true,
+  "type": "module"
+}
